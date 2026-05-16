@@ -1,0 +1,9 @@
+metric,value
+white_wine_rows,4898
+red_wine_rows,1599
+combined_rows,6497
+number_of_features_used_for_clustering,11
+quality_used_for_clustering,No
+wine_type_used_for_clustering,No
+missing_values_found,0
+standardisation_required,Yes

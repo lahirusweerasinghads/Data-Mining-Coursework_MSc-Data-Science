@@ -1,0 +1,4 @@
+linkage_method,description,typical_behaviour,cophenetic_correlation
+single,Uses the shortest distance between observations in two clusters.,"Can suffer from chaining, where clusters are connected through close individual points.",0.6435
+complete,Uses the largest distance between observations in two clusters.,Usually produces compact clusters but may be sensitive to outliers.,0.5256
+average,Uses the average distance between observations in two clusters.,Often provides a balanced compromise between single and complete linkage.,0.7375

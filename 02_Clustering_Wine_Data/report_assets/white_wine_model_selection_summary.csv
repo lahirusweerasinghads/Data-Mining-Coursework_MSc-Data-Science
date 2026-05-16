@@ -1,0 +1,6 @@
+criterion,result,explanation
+Best silhouette score,k = 2,"k = 2 had the highest silhouette score, indicating better separation and cohesion."
+Best Calinski-Harabasz score,k = 2,"k = 2 had the highest Calinski-Harabasz score, indicating stronger compactness and separation."
+Best Davies-Bouldin score,k = 9,"k = 9 had the lowest Davies-Bouldin score, but the improvement was small and the solution was less interpretable."
+Cluster interpretability,k = 2 produced two reasonably balanced and easier-to-interpret clusters,"For business and scientific interpretation, a simpler and more stable cluster solution was preferred."
+Final selected k,2,k = 2 was selected because two out of three validation metrics and interpretability favoured this solution.

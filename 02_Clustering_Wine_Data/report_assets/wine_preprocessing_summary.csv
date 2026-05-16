@@ -1,0 +1,9 @@
+step,reason
+Loaded white wine sheet,"White wine data is required for Objectives 1, 2, and 3."
+Loaded red wine sheet,Red wine data is required for Objective 1.
+Cleaned column names,Standardised column names reduce coding errors.
+Added wine type label,Wine type is needed to evaluate whether k-means clusters distinguish red and white wines.
+Merged red and white wine datasets,Objective 1 requires red and white wines to be merged before k-means clustering.
+Checked missing values,Clustering algorithms cannot directly handle missing values.
+Checked feature scales,Distance-based clustering can be distorted when features have different scales.
+Standardised features,Z-score standardisation ensures all features contribute equally to distance calculations.

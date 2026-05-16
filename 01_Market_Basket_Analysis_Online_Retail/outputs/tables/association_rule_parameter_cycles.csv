@@ -1,0 +1,4 @@
+cycle,min_support,min_confidence,min_lift,frequent_itemsets,rules_generated,runtime_seconds,purpose
+1,0.01,0.2,1.0,2155,3498,178.51,Low threshold to explore a broad set of rules
+2,0.02,0.3,1.2,401,184,2.17,Balanced threshold for interpretable and reliable rules
+3,0.03,0.4,1.5,145,18,0.91,Stricter threshold to identify stronger rules

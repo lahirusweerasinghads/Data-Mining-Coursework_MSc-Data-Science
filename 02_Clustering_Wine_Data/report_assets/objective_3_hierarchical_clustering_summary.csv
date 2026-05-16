@@ -1,0 +1,14 @@
+item,value
+Objective,Hierarchical clustering for white wines
+Dataset used,White wine dataset only
+Number of records,4898
+Features used,11
+Quality used in clustering,No
+Distance metric,Euclidean distance
+Hierarchical clustering type,Agglomerative hierarchical clustering
+Linkage methods tested,"single, complete, average"
+Best linkage method,average
+Single linkage cophenetic correlation,0.6435
+Complete linkage cophenetic correlation,0.5256
+Average linkage cophenetic correlation,0.7375
+Main interpretation,Average linkage produced the highest cophenetic correlation and best preserved the original distance structure.

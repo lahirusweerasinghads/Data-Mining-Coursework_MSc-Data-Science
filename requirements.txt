@@ -1,0 +1,16 @@
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+scikit-learn
+mlxtend
+scipy
+plotly
+networkx
+yellowbrick
+joblib
+jupyter
+notebook
+ipykernel
+python-docx

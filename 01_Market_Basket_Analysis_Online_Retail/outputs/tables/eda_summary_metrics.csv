@@ -1,0 +1,9 @@
+metric,value
+cleaned_rows,530104.0
+unique_invoices,19960.0
+unique_products,4015.0
+unique_customers,4338.0
+unique_countries,38.0
+total_quantity,5588376.0
+total_revenue,10666684.544
+uk_transaction_percentage,90.2755511022044

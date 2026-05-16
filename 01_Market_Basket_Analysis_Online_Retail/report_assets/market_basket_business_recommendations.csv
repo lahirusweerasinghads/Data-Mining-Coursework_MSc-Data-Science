@@ -1,0 +1,6 @@
+recommendation_area,recommendation,business_value
+Product recommendations,Use high-confidence and high-lift rules to recommend consequent products when customers view or purchase antecedent products.,Improves cross-selling and customer convenience.
+Bundled promotions,"Create bundle offers for strongly associated product families such as Regency teacups, lunch boxes, Charlotte bags, and Christmas decorations.",Increases average basket value.
+Website product placement,Place associated products near each other on product pages or category pages to increase cross-selling opportunities.,Improves product discovery and conversion.
+Email marketing,Use association rules to design targeted email campaigns based on recently purchased products.,Improves campaign relevance.
+Inventory planning,"Plan stock levels for complementary products together, especially for seasonal or product-family-based rules.",Reduces stock mismatch between complementary items.

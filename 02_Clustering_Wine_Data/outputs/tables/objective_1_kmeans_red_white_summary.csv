@@ -1,0 +1,14 @@
+item,value
+Objective,Distinguish red and white wines using k-means clustering
+Dataset used,Merged red and white wine dataset
+Number of records,6497
+Features used,11
+Quality used in clustering,No
+Wine type used in clustering,No
+Clustering algorithm,K-Means
+Number of clusters,2
+Cluster 0 majority class,white
+Cluster 1 majority class,red
+Accuracy,0.9858
+Sensitivity red,0.985
+Sensitivity white,0.9861

@@ -1,0 +1,7 @@
+step,explanation
+Original dataset,Raw Online Retail dataset loaded from Excel.
+Removed missing product descriptions,Product description is required to identify basket items.
+Removed cancelled invoices,Invoices starting with C represent cancelled transactions and do not reflect actual purchases.
+Removed non-positive quantities,Quantities less than or equal to zero may represent returns or invalid purchase records.
+Removed non-positive unit prices,Unit prices less than or equal to zero do not represent normal paid transactions.
+Final cleaned dataset,Dataset prepared for exploratory analysis and association rule mining.

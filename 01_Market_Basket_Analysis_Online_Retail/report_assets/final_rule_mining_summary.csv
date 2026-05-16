@@ -1,0 +1,14 @@
+item,value
+Selected country,United Kingdom
+UK invoices used,18021
+Original UK products,3996
+Filtered products used,1562
+Basket density,0.6590%
+Final algorithm,Apriori
+Final selected cycle,2
+Final min support,0.02
+Final min confidence,0.3
+Final min lift,1.2
+Final frequent itemsets,401
+Final rules,184
+Selected client-facing rules,15

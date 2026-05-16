@@ -1,0 +1,12 @@
+feature,scaled_mean,scaled_std
+fixed acidity,0.0,1.0001
+volatile acidity,-0.0,1.0001
+citric acid,0.0,1.0001
+residual sugar,0.0,1.0001
+chlorides,0.0,1.0001
+free sulfur dioxide,-0.0,1.0001
+total sulfur dioxide,0.0,1.0001
+density,-0.0,1.0001
+ph,0.0,1.0001
+sulphates,0.0,1.0001
+alcohol,-0.0,1.0001
